@@ -1,0 +1,13 @@
+url_length,has_ip,num_dots,uses_shortener,suspicious_count,special_char_count,urgent_count,financial_count,prediction,raw_text
+2,0,0,0,0,0,0,0,0,Hi
+6,0,0,0,0,0,0,0,0,Oi bot
+31,0,2,0,0,0,0,0,0,http://bantuan684.getinstan.org
+23,0,1,1,0,0,0,0,0,https://t.co/WIl5RMFAYZ
+49,0,2,0,0,0,0,0,0,https://distribution-relay.info/captcha/index.php
+49,0,2,0,1,0,0,0,0,https://distribution-relay.info/captcha/index.php
+31,0,2,0,0,0,0,0,0,http://bantuan684.getinstan.org
+49,0,2,0,1,0,0,0,0,https://distribution-relay.info/captcha/index.php
+23,0,1,1,0,0,0,0,0,https://t.co/WIl5RMFAYZ
+9,0,1,1,0,0,0,0,0,Nypost.co
+9,0,1,1,0,0,0,0,0,nypost.co
+10,0,1,1,0,0,0,0,0,nypost.com

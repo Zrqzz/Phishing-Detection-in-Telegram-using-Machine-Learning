@@ -1,0 +1,2943 @@
+2025-11-26 00:13:26,934 | INFO | Bot is starting...
+2025-11-26 00:13:28,778 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-26 00:13:28,784 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-26 00:13:51,370 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-26 00:13:51,373 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-26 00:14:01,182 | INFO | Blacklisted domain detected: bit.ly
+2025-11-26 00:14:01,182 | INFO | event=message | reason=blacklist_match | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=https://bit.ly/3XvYp0s | text="https://bit.ly/3XvYp0s"
+2025-11-26 00:14:17,370 | INFO | ⚠️ Domain is labeled safe in dataset, but continuing with model prediction for verification...
+2025-11-26 00:14:17,370 | INFO | Whitelisted domain detected: google.com
+2025-11-26 00:14:17,370 | INFO | event=message | reason=whitelist | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=0.000 | url=N/A | text="https://www.google.com"
+2025-11-26 00:14:33,114 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-26 00:14:33,116 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-26 00:14:43,735 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-26 00:14:43,737 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-26 00:47:16,439 | INFO | Bot is starting...
+2025-11-26 00:47:19,583 | INFO | Unknown command received: /test http://secure-login-paypal-verification.com/login/update
+2025-11-26 00:57:19,273 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 129, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-26 00:57:19,279 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-26 00:57:31,514 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 129, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-26 00:57:31,516 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-26 00:57:50,205 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 129, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-26 00:57:50,208 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-26 00:58:01,154 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 129, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-26 00:58:01,157 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-26 01:18:35,086 | INFO | Bot is starting...
+2025-11-26 01:18:36,832 | INFO | ⚠️ Domain is labeled safe in dataset, but continuing with model prediction for verification...
+2025-11-26 01:18:36,832 | INFO | Whitelisted domain detected: google.com
+2025-11-26 01:18:36,834 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 129, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-26 01:18:36,887 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-26 01:19:09,669 | INFO | ⚠️ Domain is labeled safe in dataset, but continuing with model prediction for verification...
+2025-11-26 01:19:09,669 | INFO | Whitelisted domain detected: google.com
+2025-11-26 01:19:09,670 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 129, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-26 01:19:09,672 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-26 01:19:15,176 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 129, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-26 01:19:15,178 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:26:38,963 | INFO | Bot is starting...
+2025-11-29 23:27:30,410 | INFO | ⚠️ Domain is labeled safe in dataset, but continuing with model prediction for verification...
+2025-11-29 23:27:30,411 | INFO | Whitelisted domain detected: google.com
+2025-11-29 23:27:30,415 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:27:30,481 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:27:38,507 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:27:38,510 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:27:46,484 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:27:46,487 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:30:26,497 | INFO | Bot is starting...
+2025-11-29 23:30:46,994 | INFO | ⚠️ Domain is labeled safe in dataset, but continuing with model prediction for verification...
+2025-11-29 23:30:46,995 | INFO | Whitelisted domain detected: google.com
+2025-11-29 23:30:46,997 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:30:47,002 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:32:09,298 | INFO | Bot is starting...
+2025-11-29 23:32:29,288 | INFO | ⚠️ Domain is labeled safe in dataset, but continuing with model prediction for verification...
+2025-11-29 23:32:29,288 | INFO | Whitelisted domain detected: google.com
+2025-11-29 23:32:29,290 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:32:29,295 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:39:50,643 | INFO | Bot is starting...
+2025-11-29 23:40:30,477 | INFO | ⚠️ Domain is labeled safe in dataset, but continuing with model prediction for verification...
+2025-11-29 23:40:30,478 | INFO | Whitelisted domain detected: google.com
+2025-11-29 23:40:30,480 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:40:30,486 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:40:52,725 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:40:52,727 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:40:59,944 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:40:59,947 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:41:13,042 | INFO | Blacklisted domain detected: tinyurl.com
+2025-11-29 23:41:13,043 | INFO | event=message | reason=blacklist_match | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=https://tinyurl.com/security-alert | text="https://tinyurl.com/security-alert"
+2025-11-29 23:41:24,096 | INFO | Blacklisted domain detected: bit.ly
+2025-11-29 23:41:24,096 | INFO | event=message | reason=blacklist_match | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/free-secure-update | text="http://bit.ly/free-secure-update"
+2025-11-29 23:41:42,581 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:41:42,584 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:41:58,842 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:41:58,844 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:42:11,508 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:42:11,511 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:42:21,851 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:42:21,853 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:42:37,319 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:42:37,321 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:42:52,534 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 130, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:42:52,536 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:47:34,341 | INFO | Bot is starting...
+2025-11-29 23:47:38,566 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:47:38,571 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:47:48,153 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:47:48,156 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:47:53,390 | INFO | Blacklisted domain detected: bit.ly
+2025-11-29 23:47:53,390 | INFO | event=message | reason=blacklist_match | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/free-stuff | text="http://bit.ly/free-stuff"
+2025-11-29 23:48:05,876 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:48:05,878 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:52:32,265 | INFO | Bot is starting...
+2025-11-29 23:52:41,667 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:52:41,672 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:57:13,887 | INFO | Bot is starting...
+2025-11-29 23:57:20,771 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:57:20,776 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:57:30,109 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-29 23:57:30,112 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-29 23:57:35,145 | INFO | Blacklisted domain detected: bit.ly
+2025-11-29 23:57:35,145 | INFO | event=message | reason=blacklist_match | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/link | text="http://bit.ly/link"
+2025-11-30 00:07:41,747 | INFO | Bot is starting...
+2025-11-30 00:07:50,301 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-30 00:07:50,306 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-30 00:07:57,337 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-30 00:07:57,339 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-11-30 00:08:03,477 | INFO | Blacklisted domain detected: bit.ly
+2025-11-30 00:08:03,478 | INFO | event=message | reason=blacklist_match | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/free-stuff | text="http://bit.ly/free-stuff"
+2025-11-30 00:08:11,648 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-11-30 00:08:11,650 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-12-01 00:31:16,228 | INFO | Bot is starting...
+2025-12-01 00:39:12,885 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-12-01 00:39:12,946 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-12-01 00:39:26,279 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-12-01 00:39:26,283 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-12-01 00:39:37,035 | INFO | Blacklisted domain detected: bit.ly
+2025-12-01 00:39:37,036 | INFO | event=message | reason=blacklist_match | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/free-stuff | text="http://bit.ly/free-stuff"
+2025-12-01 00:39:54,229 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-12-01 00:39:54,232 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-12-01 00:40:15,730 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-12-01 00:40:15,733 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-12-01 00:40:23,395 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-12-01 00:40:23,398 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-12-01 00:40:33,340 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-12-01 00:40:33,343 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-12-01 00:40:46,649 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-12-01 00:40:46,654 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-12-01 00:56:49,105 | INFO | Bot is starting...
+2025-12-01 00:56:58,050 | ERROR | Unexpected error in handle_message: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 120, in handle_message
+    prediction_label, confidence = predict_label(self.model, features_df)
+                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\ml\prediction.py", line 89, in predict_label
+    raw_prediction = int(model.predict(features_df)[0])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 903, in predict
+    proba = self.predict_proba(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 945, in predict_proba
+    X = self._validate_X_predict(X)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        self,
+    ...<4 lines>...
+        ensure_all_finite=ensure_all_finite,
+    )
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2929, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\sklearn\utils\validation.py", line 2787, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- dot_count
+- excessive_punctuation
+- financial_keywords
+- has_email
+- has_phone
+- ...
+Feature names seen at fit time, yet now missing:
+- financial_count
+- num_dots
+- suspicious_count
+- urgent_count
+- uses_shortener
+
+2025-12-01 00:56:58,056 | INFO | event=message | reason=exception | chat_id=-4867371571 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-12-01 01:08:58,351 | INFO | Bot is starting...
+2025-12-01 01:18:42,889 | INFO | Bot is starting...
+2025-12-01 01:18:49,030 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=48.000 | url=https://google.com | text="https://google.com"
+2025-12-01 01:19:26,105 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=48.000 | url=https://github.com | text="https://github.com"
+2025-12-01 01:19:36,190 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=97.000 | url=http://paypal-secure-login.com | text="http://paypal-secure-login.com"
+2025-12-01 01:19:44,561 | INFO | Blacklisted domain detected: bit.ly
+2025-12-01 01:19:44,561 | INFO | event=message | reason=blacklist_match | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/free-stuff | text="http://bit.ly/free-stuff"
+2025-12-01 01:19:51,189 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=84.000 | url=http://asdasdasd.xyz/login | text="http://asdasdasd.xyz/login"
+2025-12-01 01:20:01,836 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=86.000 | url=N/A | text="Your account has been locked. Verify immediately!"
+2025-12-01 01:20:16,511 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=48.000 | url=N/A | text="hello"
+2025-12-01 01:20:22,747 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://secure-update-login.com | text="Please update your account: http://secure-update-login.com"
+2025-12-01 01:20:29,795 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=86.000 | url=N/A | text="URGENT!! VERIFY ACCOUNT NOW!!!"
+2025-12-01 01:20:47,703 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=97.000 | url=http://paypal-secure-login.com | text="Check these: http://paypal-secure-login.com https://google.com"
+2025-12-01 01:20:57,436 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=48.000 | url=N/A | text="😂😂😂😂"
+2025-12-01 01:21:07,569 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=72.000 | url=https://google.com | text="1) https://google.com 2) http://paypal-secure-login.com 3) http://bit.ly/free-stuff"
+2025-12-01 02:39:06,929 | INFO | Bot is starting...
+2025-12-01 02:39:19,016 | INFO | event=message | reason=model_inference | chat_id=-4795643355 | user=Zrqzz | prediction=phishing | confidence=68.296 | url=http://verify-your-account-now.com/login | text="http://verify-your-account-now.com/login"
+2025-12-01 02:39:31,104 | INFO | event=message | reason=model_inference | chat_id=-4795643355 | user=Zrqzz | prediction=not_phishing | confidence=40.131 | url=http://paypal-secure-update.com | text="http://paypal-secure-update.com"
+2025-12-01 02:39:45,231 | INFO | event=message | reason=model_inference | chat_id=-4795643355 | user=nabelisme | prediction=not_phishing | confidence=82.670 | url=http://www.unikl.edu.my | text="www.unikl.edu.my"
+2025-12-01 02:39:51,511 | INFO | Blacklisted domain detected: bit.ly
+2025-12-01 02:39:51,512 | INFO | event=message | reason=blacklist_match | chat_id=-4795643355 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/free-stuff | text="http://bit.ly/free-stuff"
+2025-12-01 02:40:02,418 | INFO | event=message | reason=model_inference | chat_id=-4795643355 | user=Zrqzz | prediction=not_phishing | confidence=42.326 | url=http://192.168.1.1/login | text="http://192.168.1.1/login"
+2025-12-01 02:40:14,005 | INFO | event=message | reason=model_inference | chat_id=-4795643355 | user=Zrqzz | prediction=phishing | confidence=60.617 | url=N/A | text="“⚠️ Your account has been suspended. Verify now.”"
+2025-12-01 02:40:21,237 | INFO | event=message | reason=model_inference | chat_id=-4795643355 | user=nabelisme | prediction=not_phishing | confidence=54.287 | url=https://localhost:8834 | text="https://localhost:8834"
+2025-12-01 02:40:31,737 | INFO | event=message | reason=model_inference | chat_id=-4795643355 | user=Zrqzz | prediction=not_phishing | confidence=43.268 | url=N/A | text="“Urgent!! Your payment failed. Login immediately.”"
+2025-12-01 02:40:42,477 | INFO | event=message | reason=model_inference | chat_id=-4795643355 | user=Zrqzz | prediction=not_phishing | confidence=97.408 | url=https://www.google.com | text="https://www.google.com"
+2025-12-01 02:40:49,352 | INFO | event=message | reason=model_inference | chat_id=-4795643355 | user=nabelisme | prediction=not_phishing | confidence=67.368 | url=N/A | text=""Urgent! Butoo""
+2025-12-01 02:40:55,070 | INFO | event=message | reason=model_inference | chat_id=-4795643355 | user=Zrqzz | prediction=not_phishing | confidence=73.605 | url=https://github.com | text="https://github.com"
+2025-12-01 02:41:14,283 | INFO | event=message | reason=model_inference | chat_id=-4795643355 | user=nabelisme | prediction=not_phishing | confidence=60.146 | url=N/A | text=""Weh nak pinjam duit, rabak ni. Esok aku ganti balik""
+2025-12-01 02:41:41,044 | INFO | event=message | reason=model_inference | chat_id=-4795643355 | user=nabelisme | prediction=not_phishing | confidence=66.272 | url=N/A | text=""Ada 10 tak? Esok aku ganti balik double""
+2025-12-01 03:00:09,455 | INFO | Bot is starting...
+2025-12-01 03:00:10,960 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:00:15,260 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:00:16,490 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:00:21,172 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:00:31,133 | INFO | Bot is starting...
+2025-12-01 03:00:32,873 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:00:38,300 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:00:39,632 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:00:43,178 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:00:47,926 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:00:52,719 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=59.869 | url=http://paypal-secure-update.com | text="http://paypal-secure-update.com"
+2025-12-01 03:00:53,560 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:00:57,748 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:01:02,498 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=59.674 | url=http://192.168.1.1/login | text="http://192.168.1.1/login"
+2025-12-01 03:01:05,924 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:01:10,148 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:01:13,653 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=58.774 | url=N/A | text="Urgent!! Your payment failed. Login immediately."
+2025-12-01 03:01:21,649 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=63.061 | url=http://login-verify-check.com | text="Please verify your identity at http://login-verify-check.com"
+2025-12-01 03:01:22,152 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:01:26,335 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:01:29,911 | INFO | Blacklisted domain detected: bit.ly
+2025-12-01 03:01:29,911 | INFO | event=message | reason=blacklist_match | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/free-money | text="http://bit.ly/free-money"
+2025-12-01 03:01:41,201 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=65.685 | url=N/A | text="Your account will be suspended in 24 hours. Verify now!"
+2025-12-01 03:01:44,043 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:01:48,241 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:01:50,516 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=97.408 | url=https://www.google.com | text="https://www.google.com"
+2025-12-01 03:01:56,513 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=73.605 | url=https://github.com | text="https://github.com"
+2025-12-01 03:02:02,453 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=68.722 | url=N/A | text="Hi, how are you doing today?"
+2025-12-01 03:02:11,203 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=87.013 | url=http:///..com | text="http:///..com"
+2025-12-01 03:02:14,731 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:02:18,916 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-01 03:02:20,745 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=55.672 | url=N/A | text="Hello??!!????!!!! VERIFY 123!!! 🤨"
+2025-12-01 03:24:49,445 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-01 03:24:50,461 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-01 03:24:51,971 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-01 03:24:54,227 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-01 03:24:57,604 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-01 03:25:02,680 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-01 03:25:10,278 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-01 03:25:21,682 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-01 03:25:38,773 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-01 03:26:04,409 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-01 03:26:34,424 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-01 03:27:04,440 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-01 03:27:34,451 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-01 03:28:04,462 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-01 03:28:34,467 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-01 03:28:56,189 | INFO | Bot is starting...
+2025-12-01 03:29:14,413 | INFO | Bot is starting...
+2025-12-01 03:30:20,873 | INFO | Bot is starting...
+2025-12-01 03:30:54,131 | INFO | Bot is starting...
+2025-12-01 03:32:00,873 | INFO | Bot is starting...
+2025-12-01 03:32:30,498 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=59.869 | url=http://paypal-secure-update.com | text="http://paypal-secure-update.com"
+2025-12-01 03:32:39,325 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=64.794 | url=http://amazon-login-verify.com | text="http://amazon-login-verify.com"
+2025-12-01 03:32:47,819 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=68.000 | url=http://secure-your-account.net | text="http://secure-your-account.net"
+2025-12-01 03:32:56,095 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=67.483 | url=http://microsoft-security-alert.com | text="http://microsoft-security-alert.com"
+2025-12-01 03:33:03,981 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=62.850 | url=http://bankonline-update-verification.com | text="http://bankonline-update-verification.com"
+2025-12-01 03:33:11,764 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=64.525 | url=http://update-facebook-security.com | text="http://update-facebook-security.com"
+2025-12-01 03:33:22,974 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=67.996 | url=http://appleid-verify-now.com | text="http://appleid-verify-now.com"
+2025-12-01 03:33:31,118 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=70.962 | url=http://netflix-account-locked.com | text="http://netflix-account-locked.com"
+2025-12-01 03:33:39,121 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=59.972 | url=http://google-login-authenticate.com | text="http://google-login-authenticate.com"
+2025-12-01 03:33:48,397 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=64.525 | url=http://instagram-security-alert.net | text="http://instagram-security-alert.net"
+2025-12-01 03:33:57,115 | INFO | Blacklisted domain detected: bit.ly
+2025-12-01 03:33:57,115 | INFO | event=message | reason=blacklist_match | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/free-money | text="http://bit.ly/free-money"
+2025-12-01 03:34:06,838 | INFO | Blacklisted domain detected: tinyurl.com
+2025-12-01 03:34:06,839 | INFO | event=message | reason=blacklist_match | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://tinyurl.com/verify-paypal | text="http://tinyurl.com/verify-paypal"
+2025-12-01 03:34:15,031 | INFO | Blacklisted domain detected: t.co
+2025-12-01 03:34:15,032 | INFO | event=message | reason=blacklist_match | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://t.co/login-security | text="http://t.co/login-security"
+2025-12-01 03:34:21,756 | INFO | Blacklisted domain detected: goo.gl
+2025-12-01 03:34:21,756 | INFO | event=message | reason=blacklist_match | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://goo.gl/suspicious | text="http://goo.gl/suspicious"
+2025-12-01 03:34:32,125 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=71.077 | url=http://is.gd/free-gift | text="http://is.gd/free-gift"
+2025-12-01 03:34:42,595 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=61.083 | url=http://ow.ly/secure-login | text="http://ow.ly/secure-login"
+2025-12-01 03:34:49,784 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=56.254 | url=http://cli.gs/pay-now | text="http://cli.gs/pay-now"
+2025-12-01 03:34:56,908 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=62.086 | url=http://su.pr/update-account | text="http://su.pr/update-account"
+2025-12-01 03:35:04,978 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=52.223 | url=http://snipurl.com/login-here | text="http://snipurl.com/login-here"
+2025-12-01 03:35:12,309 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=69.234 | url=http://tiny.cc/get-free | text="http://tiny.cc/get-free"
+2025-12-01 03:35:22,533 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=62.969 | url=http://secure-update-payment-login.com | text="http://secure-update-payment-login.com"
+2025-12-01 03:35:31,553 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=72.346 | url=http://verify-now-security-alert.com | text="http://verify-now-security-alert.com"
+2025-12-01 03:35:38,425 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=63.893 | url=http://payment-update-helpdesk.net | text="http://payment-update-helpdesk.net"
+2025-12-01 03:35:45,960 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=59.474 | url=http://support-login-secure-check.com | text="http://support-login-secure-check.com"
+2025-12-01 03:35:52,742 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=67.807 | url=http://account-reset-helpcenter.net | text="http://account-reset-helpcenter.net"
+2025-12-01 03:35:59,809 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=59.392 | url=http://delivery-update-track-order.com | text="http://delivery-update-track-order.com"
+2025-12-01 03:36:07,084 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=64.179 | url=http://courier-confirmation-alert.net | text="http://courier-confirmation-alert.net"
+2025-12-01 03:36:16,366 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=63.097 | url=http://school-fees-payment-portal.net | text="http://school-fees-payment-portal.net"
+2025-12-01 03:36:23,500 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=63.443 | url=http://crypto-wallet-security-check.com | text="http://crypto-wallet-security-check.com"
+2025-12-01 03:36:31,311 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=59.587 | url=http://secure-identity-verification.net | text="http://secure-identity-verification.net"
+2025-12-01 03:36:42,522 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=59.674 | url=http://192.168.1.1/login | text="http://192.168.1.1/login"
+2025-12-01 03:36:50,087 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=63.276 | url=http://45.12.67.89:8080/auth | text="http://45.12.67.89:8080/auth"
+2025-12-01 03:36:56,842 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=67.700 | url=http://103.44.220.12/secure/verify | text="http://103.44.220.12/secure/verify"
+2025-12-01 03:37:03,297 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=65.627 | url=http://22.145.33.88/paynow | text="http://22.145.33.88/paynow"
+2025-12-01 03:37:10,771 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=50.776 | url=http://8.8.8.8/update | text="http://8.8.8.8/update"
+2025-12-01 03:37:17,741 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=50.776 | url=http://10.0.0.5/reset | text="http://10.0.0.5/reset"
+2025-12-01 03:37:25,532 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=59.674 | url=http://172.33.44.5/login | text="http://172.33.44.5/login"
+2025-12-01 03:37:32,034 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=62.023 | url=http://123.144.55.10/bank | text="http://123.144.55.10/bank"
+2025-12-01 03:37:38,524 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=65.866 | url=http://201.22.140.5/confirm | text="http://201.22.140.5/confirm"
+2025-12-01 03:37:44,973 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=73.584 | url=http://66.249.66.1/account/verify | text="http://66.249.66.1/account/verify"
+2025-12-01 03:37:54,844 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=58.774 | url=N/A | text="Urgent!! Your payment failed. Login immediately."
+2025-12-01 03:38:04,124 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=65.685 | url=N/A | text="Your account will be suspended in 24 hours. Verify now."
+2025-12-01 03:38:11,194 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=52.422 | url=N/A | text="⚠️ Security alert: Suspicious login detected!"
+2025-12-01 03:38:17,947 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=65.509 | url=N/A | text="Your bank account has been locked due to unusual activity."
+2025-12-01 03:38:25,820 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=53.063 | url=N/A | text="Immediate action required: Update your password."
+2025-12-01 03:38:32,488 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=54.464 | url=N/A | text="Your Apple ID has been compromised. Reset now."
+2025-12-01 03:38:38,941 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=61.197 | url=N/A | text="Your parcel is waiting. Confirm your payment urgently."
+2025-12-01 03:38:47,551 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=58.712 | url=N/A | text="Your Netflix subscription has been blocked. Update billing."
+2025-12-01 03:38:56,788 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=64.691 | url=N/A | text="Payment unsuccessful! Verify your credit card information."
+2025-12-01 03:39:03,135 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=61.478 | url=N/A | text="Your Facebook account will be disabled. Reactivate now."
+2025-12-01 03:39:10,072 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=58.027 | url=N/A | text="Your email storage is full. Re-login to extend capacity."
+2025-12-01 03:39:16,829 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=53.063 | url=N/A | text="Unauthorized login detected from another device!"
+2025-12-01 03:39:24,468 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=58.597 | url=N/A | text="Your identity must be verified to continue using your account."
+2025-12-01 03:39:34,622 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=51.928 | url=N/A | text="Your invoice is overdue. Make payment to avoid penalties."
+2025-12-01 03:39:40,628 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=63.330 | url=N/A | text="ATTENTION!!! Your card will be CHARGED unless you cancel NOW!"
+2025-12-01 03:39:46,947 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=54.928 | url=N/A | text="Your refund is available. Provide your bank details ASAP."
+2025-12-01 03:39:55,533 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=51.688 | url=N/A | text="Important notice: Account verification required."
+2025-12-01 03:40:01,702 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=50.267 | url=N/A | text="Your Two-Factor authentication failed. Verify again!"
+2025-12-01 03:40:07,825 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=53.632 | url=N/A | text="ALERT: Unusual activity detected. Login to restore access."
+2025-12-01 03:40:13,866 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=54.932 | url=N/A | text="Your tax refund is ready. Submit details immediately."
+2025-12-01 03:40:24,356 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=69.064 | url=http://paypal-check-verify.com | text="Your account has been limited. Verify at http://paypal-check-verify.com"
+2025-12-01 03:40:32,401 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=58.954 | url=http://dhl-delivery-alert.net | text="Delivery failed. Update info at http://dhl-delivery-alert.net"
+2025-12-01 03:40:38,650 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=62.659 | url=http://fedex-track-help.com | text="Your package is on hold. Confirm: http://fedex-track-help.com"
+2025-12-01 03:40:45,101 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=63.063 | url=http://crypto-login-verify.net | text="Your wallet login expired. Reconnect: http://crypto-login-verify.net"
+2025-12-01 03:40:51,212 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=61.755 | url=http://gov-refund-check.com | text="Tax refund available. Submit form: http://gov-refund-check.com"
+2025-12-01 03:40:56,795 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=62.261 | url=http://secure-payment-portal.org | text="Payment failed. Validate at http://secure-payment-portal.org"
+2025-12-01 03:41:02,611 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=63.063 | url=http://secure-auth-check.net | text="We've detected suspicious activity. Login: http://secure-auth-check.net"
+2025-12-01 03:41:08,548 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=62.260 | url=http://mybank-online-secure.com | text="Your bank needs verification: http://mybank-online-secure.com"
+2025-12-01 03:41:18,995 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=63.060 | url=http://claim-reward-fast.net | text="Bonus reward waiting. Claim now: http://claim-reward-fast.net"
+2025-12-01 03:41:25,142 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=62.661 | url=http://id-check-system.com | text="Identity verification failed. Reconfirm: http://id-check-system.com"
+2025-12-01 03:41:32,616 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=97.408 | url=https://www.google.com | text="https://www.google.com"
+2025-12-01 03:41:38,863 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=92.939 | url=https://www.microsoft.com | text="https://www.microsoft.com"
+2025-12-01 03:41:45,110 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=73.605 | url=https://github.com | text="https://github.com"
+2025-12-01 03:41:51,065 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=62.394 | url=https://stackoverflow.com | text="https://stackoverflow.com"
+2025-12-01 03:41:58,111 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=97.639 | url=https://www.apple.com | text="https://www.apple.com"
+2025-12-01 03:42:04,975 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=96.978 | url=https://maps.google.com | text="https://maps.google.com"
+2025-12-01 03:42:11,945 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=97.408 | url=https://www.python.org | text="https://www.python.org"
+2025-12-01 03:42:17,522 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=96.978 | url=https://www.netflix.com | text="https://www.netflix.com"
+2025-12-01 03:42:24,635 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=67.555 | url=N/A | text="Can you send the report by evening?"
+2025-12-01 03:42:36,513 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=66.272 | url=N/A | text="Did you see the football match yesterday?"
+2025-12-01 03:42:43,171 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=68.160 | url=N/A | text="Please bring snacks tomorrow."
+2025-12-01 03:56:55,856 | INFO | Bot is starting...
+2025-12-01 03:57:01,309 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=67.364 | url=http://com.security-check.info | text="Your Apple ID has been locked — verify here: ɑρρӏе.com.security-check.info"
+2025-12-01 03:57:13,006 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=57.171 | url=N/A | text="You have outstanding summons. Pay immediately to avoid legal action."
+2025-12-01 03:57:21,595 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=58.751 | url=N/A | text="Your parcel is on hold, verify payment now."
+2025-12-01 03:57:28,261 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=62.930 | url=N/A | text="You won a RM5,000 bonus from bank X, verify details here."
+2025-12-01 03:57:36,587 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=74.364 | url=https://service.verify-security.com/auth/reset/confirm | text="https://service.verify-security.com/auth/reset/confirm"
+2025-12-01 04:45:32,513 | INFO | Bot is starting...
+2025-12-01 04:45:43,359 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=68.774 | url=N/A | text="URGENT!! Your payment failed. Login immediately."
+2025-12-01 06:35:50,721 | INFO | Bot is starting...
+2025-12-01 06:35:52,357 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=68.774 | url=N/A | text="URGENT!! Your payment failed. Login immediately."
+2025-12-01 06:35:54,402 | ERROR | Failed to send to backend: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /save (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025934DCF4D0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-12-01 06:35:54,867 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=47.926 | url=N/A | text="URGENT! Your payment failed."
+2025-12-01 06:35:56,920 | ERROR | Failed to send to backend: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /save (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025934DDE850>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-12-01 06:35:57,320 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=47.926 | url=N/A | text="URGENT! Your payment failed."
+2025-12-01 06:35:59,366 | ERROR | Failed to send to backend: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /save (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025934DDD950>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-12-01 06:36:00,142 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=63.869 | url=http://paypal-secure-update.com | text="http://paypal-secure-update.com"
+2025-12-01 06:36:02,181 | ERROR | Failed to send to backend: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /save (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025934EAA190>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-12-01 06:46:54,739 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=48.117 | url=N/A | text="URGENT!! Your payment failed."
+2025-12-11 00:54:20,288 | INFO | Bot is starting...
+2025-12-11 00:55:48,625 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=72.764 | url=http://maybank-login-secure.verify-session.com/login/auth/update | text="http://maybank-login-secure.verify-session.com/login/auth/update"
+2025-12-11 00:55:50,658 | ERROR | Failed to send to backend: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /save (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001E965432CF0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-12-11 00:56:04,457 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=60.052 | url=http://lazada.my-promo-freegift.claim-now.net | text="http://lazada.my-promo-freegift.claim-now.net"
+2025-12-11 00:56:06,492 | ERROR | Failed to send to backend: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /save (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001E9654DD810>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-12-11 00:56:14,699 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=81.764 | url=https://google-account-security-alert.verify-now-login.com/auth | text="https://google-account-security-alert.verify-now-login.com/auth"
+2025-12-11 00:56:16,728 | ERROR | Failed to send to backend: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /save (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001E96550DBD0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-12-11 00:56:25,860 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=77.364 | url=http://reset-password-now.secure-authenticate.net/id/confirm | text="http://reset-password-now.secure-authenticate.net/id/confirm"
+2025-12-11 00:56:27,884 | ERROR | Failed to send to backend: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /save (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001E9655A68B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-12-11 00:56:31,269 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=73.525 | url=N/A | text="Hi"
+2025-12-11 00:56:33,296 | ERROR | Failed to send to backend: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /save (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001E9655A7490>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-12-11 00:56:42,751 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=phishing | confidence=68.588 | url=http://198.77.45.2/login/update | text="http://198.77.45.2/login/update"
+2025-12-11 00:56:44,800 | ERROR | Failed to send to backend: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /save (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001E9654AAB10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-12-11 00:56:52,074 | INFO | event=message | reason=model_inference | chat_id=-4867371571 | user=Zrqzz | prediction=not_phishing | confidence=97.408 | url=https://www.google.com | text="https://www.google.com"
+2025-12-11 00:56:54,101 | ERROR | Failed to send to backend: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /save (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001E96557E9C0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-12-11 03:00:38,444 | INFO | Bot is starting...
+2025-12-11 03:02:04,347 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=58.725 | url=http://corp-auth-check.com | text="http://corp-auth-check.com"
+2025-12-11 03:02:06,410 | ERROR | Failed to send to backend: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /save (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000017876D2F770>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-12-11 03:06:51,161 | INFO | Bot is starting...
+2025-12-11 03:06:52,934 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=58.725 | url=http://corp-auth-check.com | text="http://corp-auth-check.com"
+2025-12-11 03:15:31,049 | INFO | Bot is starting...
+2025-12-11 03:15:32,831 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=61.093 | url=http://corp-auth-check.com | text="http://corp-auth-check.com ""
+2025-12-11 03:16:27,640 | INFO | Bot is starting...
+2025-12-11 03:17:30,066 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=63.290 | url=https://poslaju-track-fee.com | text="https://poslaju-track-fee.com"
+2025-12-11 03:17:32,114 | ERROR | Failed to send to backend: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /save (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000024E2EA2ECF0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-12-11 03:48:38,379 | INFO | Bot is starting...
+2025-12-11 04:05:11,627 | INFO | Bot is starting...
+2025-12-11 04:05:13,038 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:05:17,337 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:05:18,568 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:05:23,269 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:05:25,014 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:05:30,960 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:05:33,517 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:05:37,086 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:05:40,663 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:05:46,262 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:05:51,844 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:06:00,241 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:06:08,534 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:06:20,726 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:06:24,910 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:06:36,056 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-11 04:06:42,941 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:06:47,242 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:07:13,560 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:07:17,762 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:07:48,376 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:07:52,563 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:08:16,904 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=79.764 | url=http://www.bank-secure-log-in.com/account/verify?id=987654 | text="Your bank account has been flagged for suspicious activity. To prevent your account from being locked, click the link below to confirm your identity: http://www.bank-secure-log-in.com/account/verify?id=987654 Please do this immediately to avoid disruptions in your services."
+2025-12-11 04:08:23,194 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:08:27,495 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:08:58,113 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 04:09:02,413 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2025-12-11 05:33:26,883 | INFO | Bot is starting...
+2025-12-11 06:30:20,707 | INFO | Bot is starting...
+2025-12-11 11:26:22,395 | INFO | Bot is starting...
+2025-12-16 02:36:25,155 | INFO | Bot is starting...
+2025-12-16 02:37:07,811 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=72.577 | url=N/A | text="This is urgent, please transfer money to my account"
+2025-12-16 02:37:14,375 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=73.525 | url=N/A | text="hi"
+2025-12-16 02:37:22,047 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=73.498 | url=N/A | text="how are you"
+2025-12-16 02:37:25,226 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=65.489 | url=N/A | text="urgent"
+2025-12-16 02:37:35,708 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=73.401 | url=N/A | text="s clksnlkvsmvslmvsld"
+2025-12-18 01:19:02,421 | INFO | Bot is starting...
+2025-12-18 01:19:05,317 | INFO | event=message | reason=model_inference | chat_id=811474009 | user=pablomaorigonzalez | prediction=not_phishing | confidence=63.000 | url=https://unikl-wallet-ac9b9.web.app | text="https://unikl-wallet-ac9b9.web.app"
+2025-12-18 01:19:39,697 | INFO | event=message | reason=model_inference | chat_id=811474009 | user=pablomaorigonzalez | prediction=not_phishing | confidence=67.000 | url=http://instagram-com/abc123 | text="Click this link: http://instagram-com/abc123"
+2025-12-18 01:19:47,966 | INFO | event=message | reason=model_inference | chat_id=811474009 | user=pablomaorigonzalez | prediction=not_phishing | confidence=70.000 | url=http://Bobhaha.com | text="Bobhaha.com"
+2025-12-18 23:19:54,373 | INFO | Bot is starting...
+2025-12-18 23:20:11,950 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=65.230 | url=N/A | text="mock viva khas soalan “how the model learns”"
+2025-12-18 23:20:21,748 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=66.463 | url=N/A | text="<script>alert(1)</script>"
+2025-12-18 23:20:32,309 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=73.503 | url=N/A | text="; rm -rf /"
+2025-12-18 23:20:42,115 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=73.511 | url=N/A | text="$(whoami"
+2025-12-18 23:20:49,232 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=73.459 | url=N/A | text="../../etc/passwd"
+2025-12-18 23:20:58,691 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=67.176 | url=N/A | text="hxxp://secure[.]login[.]com"
+2025-12-18 23:21:12,341 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=46.902 | url=http://%77%77%77.google.com | text="http://%77%77%77.google.com"
+2025-12-18 23:21:21,934 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=75.889 | url=http://bit.ly@google.com | text="http://bit.ly@google.com"
+2025-12-18 23:21:47,317 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=66.438 | url=N/A | text="URGENT: Your account will be locked."
+2025-12-18 23:21:59,045 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=43.116 | url=N/A | text="Please verify immediately."
+2025-12-18 23:22:30,494 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=74.319 | url=https://google.com | text="https://google.com Urgent security alert, verify now!"
+2025-12-18 23:27:49,318 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=68.722 | url=N/A | text="../../../../windows/system32"
+2025-12-18 23:29:05,787 | INFO | Blacklisted domain detected: bit.ly
+2025-12-18 23:29:05,787 | INFO | event=message | reason=blacklist_match | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/test | text="URGENT! Verify your account now http://bit.ly/test"
+2025-12-18 23:32:40,694 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=44.719 | url=http://%%%% | text="http://%%%%"
+2025-12-18 23:33:20,779 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:22,144 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:23,239 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:24,714 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:25,850 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:27,182 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:28,497 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:29,531 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:30,763 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:32,098 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:33,577 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:34,570 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:35,981 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:37,277 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:38,543 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:39,468 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:40,771 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:41,928 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:43,185 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:44,280 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:45,399 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:46,538 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:47,664 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:48,891 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:49,932 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:51,156 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:52,372 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:53,625 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:54,725 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:55,648 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:33:57,381 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=84.064 | url=http://secure-update-login.com/verify?id=123456 | text="Urgent: Your account has been compromised! Click the link below to verify and secure your account immediately: http://secure-update-login.com/verify?id=123456 Failure to verify may result in account suspension. Please do not ignore this message."
+2025-12-18 23:36:48,444 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=74.411 | url=N/A | text="for i in range(20): send_message("URGENT verify account now")"
+2025-12-18 23:43:02,858 | INFO | Blacklisted domain detected: bit.ly
+2025-12-18 23:43:02,858 | INFO | event=message | reason=blacklist_match | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/test | text="URGENT! Verify your account now http://bit.ly/test"
+2025-12-18 23:44:24,449 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=74.350 | url=https://google.com | text="https://google.com Urgent security alert. Verify immediately."
+2025-12-18 23:46:51,055 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=67.765 | url=N/A | text="Your account has been locked. Act now."
+2025-12-18 23:48:57,941 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=44.719 | url=http://%%%% | text="http://%%%%"
+2025-12-19 00:47:55,490 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 00:47:56,539 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 00:47:58,046 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 00:48:00,300 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 00:48:03,685 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 00:48:08,751 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 02:22:41,003 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 02:22:42,049 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 02:22:43,555 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 02:22:45,808 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 02:22:49,190 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 02:22:54,259 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 07:58:50,865 | INFO | Bot is starting...
+2025-12-19 07:59:07,095 | INFO | Blacklisted domain detected: bit.ly
+2025-12-19 07:59:07,096 | INFO | event=message | reason=blacklist_match | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/test | text="URGENT! Verify your account now http://bit.ly/test"
+2025-12-19 07:59:23,458 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=67.765 | url=N/A | text="Your account has been locked. Act now."
+2025-12-19 07:59:37,467 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=73.605 | url=https://google.com | text="https://google.com"
+2025-12-19 07:59:54,787 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=68.722 | url=N/A | text="../../../../windows/system32"
+2025-12-19 08:00:04,683 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=44.719 | url=http://%%%% | text="http://%%%%"
+2025-12-19 08:09:24,384 | INFO | Bot is starting...
+2025-12-19 08:11:23,045 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=74.518 | url=N/A | text="text = "Your account has been locked. Act now to restore access." url = None"
+2025-12-19 08:11:40,587 | INFO | Blacklisted domain detected: bit.ly
+2025-12-19 08:11:40,587 | INFO | event=message | reason=blacklist_match | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/test | text="text = "URGENT! Verify your account now" url = "http://bit.ly/test""
+2025-12-19 08:12:08,055 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=74.363 | url=https://google.com | text="text = "Urgent security alert. Verify immediately." url = "https://google.com""
+2025-12-19 08:16:25,256 | ERROR | Unexpected error in handle_message: Invalid IPv6 URL
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 126, in handle_message
+    domain = extract_domain_from_url(url)
+  File "c:\Users\user\Desktop\Machine learning test\ml\preprocessing.py", line 50, in extract_domain_from_url
+    parsed = urlparse(url)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2544.0_x64__qbz5n2kfra8p0\Lib\urllib\parse.py", line 395, in urlparse
+    splitresult = urlsplit(url, scheme, allow_fragments)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2544.0_x64__qbz5n2kfra8p0\Lib\urllib\parse.py", line 516, in urlsplit
+    _check_bracketed_netloc(netloc)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2544.0_x64__qbz5n2kfra8p0\Lib\urllib\parse.py", line 447, in _check_bracketed_netloc
+    raise ValueError("Invalid IPv6 URL")
+ValueError: Invalid IPv6 URL
+2025-12-19 08:16:25,260 | INFO | event=message | reason=exception | chat_id=886783674 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2025-12-19 11:59:58,677 | INFO | Bot is starting...
+2025-12-19 12:00:00,367 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=73.605 | url=https://google.com | text="https://google.com"
+2025-12-19 12:01:41,992 | INFO | Blacklisted domain detected: bit.ly
+2025-12-19 12:01:41,993 | INFO | event=message | reason=blacklist_match | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/test | text="URGENT! Verify your account now http://bit.ly/test"
+2025-12-19 12:03:26,473 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=74.350 | url=https://google.com | text="Urgent security alert. Verify immediately. https://google.com"
+2025-12-19 12:09:39,586 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:09:40,605 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:09:42,125 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:09:44,388 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:09:47,769 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:09:52,846 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:10:00,446 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:10:11,853 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:10:28,946 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:10:54,592 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:11:24,603 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:11:54,615 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:12:24,620 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:12:54,636 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:13:24,655 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:13:54,662 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:14:24,667 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:14:54,684 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:15:24,693 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:15:54,703 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:16:24,707 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:16:54,723 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:17:24,732 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:17:54,743 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:18:24,751 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:18:54,770 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:19:24,780 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:19:54,796 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:20:24,807 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:20:54,822 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2025-12-19 12:27:40,550 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=88.204 | url=http://www.uit.edu | text="www.uit.edu"
+2025-12-19 12:28:00,070 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=95.892 | url=http://testasp.vulnweb.com | text="testasp.vulnweb.com"
+2026-01-24 22:04:28,683 | INFO | Bot is starting...
+2026-01-24 22:28:14,783 | ERROR | Unhandled exception: httpx.ReadError: 
+NoneType: None
+2026-01-24 22:44:22,440 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=74.561 | url=N/A | text="URGENT: Your account will be suspended. Verify immediately to avoid permanent blocking."
+2026-01-24 22:44:42,327 | INFO | Blacklisted domain detected: bit.ly
+2026-01-24 22:44:42,328 | INFO | event=message | reason=blacklist_match | chat_id=886783674 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/secure-login | text="Your bank account has been locked. Verify now at http://bit.ly/secure-login"
+2026-01-24 22:45:43,618 | INFO | event=message | reason=model_inference | chat_id=886783674 | user=Zrqzz | prediction=not_phishing | confidence=68.009 | url=N/A | text="Hi, are we meeting later today?"
+2026-01-24 22:50:43,235 | INFO | event=message | reason=no_text_content | chat_id=-5119973776 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2026-01-24 22:50:59,895 | INFO | event=message | reason=model_inference | chat_id=-5119973776 | user=Zrqzz | prediction=not_phishing | confidence=68.009 | url=N/A | text="Hi, are we meeting later today?"
+2026-01-24 22:55:47,998 | INFO | event=message | reason=no_text_content | chat_id=-5119973776 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2026-01-24 22:55:48,743 | ERROR | Unexpected error in handle_message: Forbidden: bot was kicked from the group chat
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 106, in handle_message
+    await self._log_and_fallback(update, context, "", None, None, "no_text_content")
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 318, in _log_and_fallback
+    await self._fallback(update, context, reason=reason)
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 306, in _fallback
+    await update.message.reply_text(reply)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\_message.py", line 1829, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<20 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 2988, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\_bot.py", line 1099, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<19 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 629, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\_bot.py", line 809, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\_bot.py", line 697, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 369, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\_bot.py", line 726, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 197, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 344, in _request_wrapper
+    raise Forbidden(message)
+telegram.error.Forbidden: Forbidden: bot was kicked from the group chat
+2026-01-24 22:55:48,891 | INFO | event=message | reason=exception | chat_id=-5119973776 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2026-01-24 22:55:49,196 | ERROR | Unhandled exception: Forbidden: bot was kicked from the group chat
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 106, in handle_message
+    await self._log_and_fallback(update, context, "", None, None, "no_text_content")
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 318, in _log_and_fallback
+    await self._fallback(update, context, reason=reason)
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 306, in _fallback
+    await update.message.reply_text(reply)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\_message.py", line 1829, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<20 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 2988, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\_bot.py", line 1099, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<19 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 629, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\_bot.py", line 809, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\_bot.py", line 697, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 369, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\_bot.py", line 726, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 197, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 344, in _request_wrapper
+    raise Forbidden(message)
+telegram.error.Forbidden: Forbidden: bot was kicked from the group chat
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\ext\_application.py", line 1298, in process_update
+    await coroutine
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 158, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 188, in handle_message
+    await self._log_and_fallback(update, context, "", None, None, "exception")
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 318, in _log_and_fallback
+    await self._fallback(update, context, reason=reason)
+  File "c:\Users\user\Desktop\Machine learning test\bot\bot_handler.py", line 306, in _fallback
+    await update.message.reply_text(reply)
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\_message.py", line 1829, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<20 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 2988, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\_bot.py", line 1099, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<19 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 629, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\_bot.py", line 809, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\_bot.py", line 697, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 369, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\_bot.py", line 726, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 197, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\user\Desktop\Machine learning test\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 344, in _request_wrapper
+    raise Forbidden(message)
+telegram.error.Forbidden: Forbidden: bot was kicked from the group chat
+2026-01-24 23:17:14,421 | ERROR | Unhandled exception: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+NoneType: None
+2026-01-24 23:30:45,373 | INFO | Bot is starting...
+2026-01-24 23:31:45,958 | INFO | event=message | reason=no_text_content | chat_id=-5139388222 | user=Zrqzz | prediction=N/A | confidence=N/A | url=N/A | text=""
+2026-01-24 23:33:40,797 | ERROR | Unhandled exception: httpx.ReadError: 
+NoneType: None
+2026-01-24 23:38:35,611 | INFO | event=message | reason=model_inference | chat_id=-5139388222 | user=Zrqzz | prediction=not_phishing | confidence=73.469 | url=N/A | text="Hi, how are you"
+2026-01-24 23:39:24,830 | INFO | event=message | reason=model_inference | chat_id=-5139388222 | user=Zrqzz | prediction=phishing | confidence=74.561 | url=N/A | text="URGENT: Your account will be suspended. Verify immediately to avoid permanent blocking."
+2026-01-24 23:40:24,058 | INFO | Blacklisted domain detected: bit.ly
+2026-01-24 23:40:24,059 | INFO | event=message | reason=blacklist_match | chat_id=-5139388222 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/secure-login | text="Your bank account has been locked. Verify now at http://bit.ly/secure-login"
+2026-01-24 23:53:31,768 | INFO | event=message | reason=model_inference | chat_id=-5139388222 | user=Zrqzz | prediction=not_phishing | confidence=73.381 | url=N/A | text="Hi, how are you today"
+2026-01-24 23:54:39,750 | INFO | event=message | reason=model_inference | chat_id=-5139388222 | user=Zrqzz | prediction=phishing | confidence=74.561 | url=N/A | text="URGENT: Your account will be suspended. Verify immediately to avoid permanent blocking."
+2026-01-24 23:55:26,159 | INFO | Blacklisted domain detected: bit.ly
+2026-01-24 23:55:26,159 | INFO | event=message | reason=blacklist_match | chat_id=-5139388222 | user=Zrqzz | prediction=phishing | confidence=100.000 | url=http://bit.ly/secure-login | text="Your bank account has been locked. Verify now at http://bit.ly/secure-login"
+2026-01-24 23:56:38,282 | ERROR | Unhandled exception: httpx.ReadError: 
+NoneType: None
+2026-01-25 00:03:16,905 | ERROR | Unhandled exception: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+NoneType: None
+2026-01-25 00:16:21,286 | ERROR | Unhandled exception: httpx.ReadError: 
+NoneType: None

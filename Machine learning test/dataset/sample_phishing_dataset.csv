@@ -1,0 +1,7 @@
+url_length,has_ip,num_dots,suspicious_keywords,special_char_count,urgent_words,financial_words,label
+25,1,4,1,3,2,2,1
+19,0,2,0,1,0,0,0
+47,0,3,1,5,3,1,1
+52,1,5,1,6,1,3,1
+23,0,1,0,0,0,0,0
+60,1,4,1,7,4,2,1
